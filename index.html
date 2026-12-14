@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polar, demo para una tienda de café</title>
+  <meta name="description" content="Demo de Polar: caja, inventario y pedido sugerido para una tienda de café de ejemplo. Funciona en el navegador, sin instalar nada.">
+  <meta name="theme-color" content="#5A1D2C">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="barra__marca">
+      <span class="logotipo">Polar</span>
+      <span class="barra__tienda">Tienda de café de ejemplo</span>
+    </div>
+    <nav class="pestanas" aria-label="Pantallas">
+      <a href="#caja" data-vista="caja">Caja</a>
+      <a href="#inventario" data-vista="inventario">Inventario</a>
+      <a href="#pedido" data-vista="pedido">Pedido sugerido</a>
+    </nav>
+    <button type="button" class="boton boton--barra" id="reiniciar">Reiniciar demo</button>
+  </header>
+
+  <p class="aviso">
+    Esto es una demo con datos inventados: lo que hagas se guarda solo en tu navegador.
+    La app completa está en <a href="https://github.com/polbaDev/polar-vapes">GitHub</a>.
+    Hecha por <a href="https://polbadev.github.io">Pol Balaguer</a>.
+  </p>
+
+  <main id="vista" class="vista" tabindex="-1"></main>
+
+  <div class="aviso-flotante" id="mensaje" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
